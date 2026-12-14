@@ -38,7 +38,8 @@
     </ul>
 
     <h2>3. Saklama</h2>
-    <p>OAuth belirteçleri ve analitik verileri yalnızca kanal sahibinin kendi bilgisayarında/sunucusunda, erişimi kısıtlı bir klasörde ve yerel bir SQLite veritabanında saklanır. Analitik verileri en fazla deney süresi artı 12 ay boyunca tutulur ve istenildiği zaman silinebilir. Erişim iptal edildiğinde belirteçler silinir.</p>
+    <p>OAuth belirteçleri ve analitik verileri yalnızca kanal sahibinin kendi bilgisayarında/sunucusunda, erişimi kısıtlı bir klasörde ve yerel bir SQLite veritabanında saklanır. Analitik verileri en fazla deney süresi artı 12 ay boyunca tutulur ve istenildiği zaman silinebilir. Araç, bu verilerden iki seriyi karşılaştırmak için kendi ölçümlerini (ör. seri başına medyan izlenme) hesaplar; bunlar YouTube verisi değil, aracın kendi hesaplamasıdır ve yalnızca kanal sahibine gösterilir. Araç her çalıştığında, en geç 30 günde bir, yetkinin hâlâ geçerli olduğunu doğrular.</p>
+    <p>Silme: Kanal sahibi verilerinin silinmesini istediğinde ya da erişimi iptal ettiğinde, araçta saklanan tüm belirteçler ve YouTube verileri en geç 7 gün içinde silinir. Aracın sakladığı verileri silmek, YouTube'da saklanan verileri hiçbir şekilde etkilemez.</p>
 
     <h2>4. Paylaşım</h2>
     <p>Bu veriler satılmaz, üçüncü taraflarla paylaşılmaz veya devredilmez ve reklam amacıyla kullanılmaz.</p>
@@ -75,7 +76,8 @@
     </ul>
 
     <h2>3. Storage and retention</h2>
-    <p>OAuth tokens and analytics numbers are stored only locally on the owner's computer or server, in an access-restricted folder and a local SQLite database. Analytics data is kept at most for the duration of the experiment plus 12 months and can be deleted at any time. Tokens are deleted when access is revoked.</p>
+    <p>OAuth tokens and analytics numbers are stored only locally on the owner's computer or server, in an access-restricted folder and a local SQLite database. Analytics data is kept at most for the duration of the experiment plus 12 months and can be deleted at any time. The tool computes its own comparison figures from this data (e.g., median views per series); these are the tool's own calculations, not data from YouTube, and are shown only to the channel owner. Each time the tool runs, and at least every 30 days, it confirms that its authorization is still valid.</p>
+    <p>Deletion: when the channel owner asks for their data to be deleted or revokes access, all tokens and YouTube data stored by the tool are deleted within 7 days. Deleting data stored by the tool does not in any way affect data stored by YouTube.</p>
 
     <h2>4. Sharing</h2>
     <p>This data is never sold, shared, or transferred to third parties, and is not used for advertising.</p>
